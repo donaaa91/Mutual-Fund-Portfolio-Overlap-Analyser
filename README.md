@@ -14,12 +14,6 @@ expense ratios for what is functionally ~40% the same portfolio is paying for
 diversification they don't have. This tool makes that overlap measurable
 instead of assumed.
 
-## Live Dashboard
-
-[INSERT LINK HERE — only after confirming 0 data-source alerts in Tableau
-and independently verifying in an incognito browser that Top Holdings and
-Position Sizing Comparison show the same 20 companies]
-
 ## Data Sources
 
 - HDFC Large Cap Fund — monthly portfolio disclosure, HDFC AMC, 31 May 2026
