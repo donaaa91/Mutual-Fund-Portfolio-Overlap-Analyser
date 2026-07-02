@@ -61,16 +61,12 @@ are running near-identical top-line financial sector bets.
 - **Tableau Public** — dashboard and visualization layer
 
 ## Repository Structure
-
 ```
-mutual-fund-overlap-analyser/
+Mutual-Fund-Portfolio-Overlap-Analyser/
 ├── README.md
-├── notebook.ipynb
 ├── requirements.txt
-├── data/
-│   └── (sample cleaned CSVs — raw AMC files not redistributed, see below)
-└── dashboard/
-    └── MutualFunds.twb
+├── MutualFunds.ipynb      
+└── MutualFunds.twb        
 ```
 
 ## Running Locally
